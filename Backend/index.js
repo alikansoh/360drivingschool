@@ -38,7 +38,7 @@ app.use(
       if (!origin || allowedOrigins.includes(origin)) {
         return callback(null, true);
       }
-      return callback(new Error("CORS policy: This origin is not allowed"));
+      return callback(new Error("CORS policy: Thiss origin is not allowed"));
     },
     credentials: true,
   })
